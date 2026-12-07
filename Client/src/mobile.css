@@ -1,0 +1,62 @@
+.tabBar{display:none}
+@media (max-width:768px){
+  html{scroll-behavior:smooth;overscroll-behavior-y:none;-webkit-text-size-adjust:100%}
+  body{background:var(--color-bg);-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
+  button,a,li{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+  :root{min-width:100%}
+  .App,.container{min-width:100%;width:100%}
+  html,body{max-width:100%;overflow-x:hidden}
+  .App,.container{overflow-x:hidden!important;overflow-y:visible!important}
+  .container>*{min-width:0!important;max-width:100%}
+  .skillsBanner{width:100%!important;min-width:0!important}
+  .nav{box-sizing:border-box}
+  .about{box-sizing:border-box}
+  .container{padding-top:calc(56px + env(safe-area-inset-top));padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+  #home,#work,#about,#contact{scroll-margin-top:70px}
+
+  /* top app bar */
+  .nav{position:fixed!important;top:0;left:0;right:0;z-index:60;width:100%!important;height:calc(56px + env(safe-area-inset-top))!important;padding:env(safe-area-inset-top) 16px 0!important;background:rgba(26,26,26,.82)!important;backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%);border-bottom:1px solid var(--color-dark-border)}
+  .nav-items{display:none!important}
+  .myName{font-size:1.25rem!important}
+  .contactBtn{min-height:36px;padding:6px 14px!important}
+
+  /* bottom tab bar */
+  .tabBar{display:flex;position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:60;padding:6px;gap:4px;border-radius:22px;background:rgba(26,26,26,.88);backdrop-filter:blur(18px) saturate(170%);-webkit-backdrop-filter:blur(18px) saturate(170%);border:1px solid var(--color-dark-border);box-shadow:0 10px 30px -8px rgba(0,0,0,.5)}
+  .tab{flex:1;min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:0;border-radius:16px;background:none;color:var(--color-purple-light);font:500 11px var(--font-serious);transition:background .2s,color .2s,transform .15s}
+  .tab:active{transform:scale(.92)}
+  .tab.on{color:var(--color-dark);background:var(--color-primary)}
+
+  /* hero */
+  .hero{width:100%!important;height:auto!important;flex-direction:column!important;align-items:stretch!important;padding:24px 0 28px}
+  .heroAbout{width:100%!important;margin-top:0!important;align-items:flex-start}
+  .heroAbout h4,.heroCreds{margin-left:20px!important}
+  .heroCreds,.ctaBtns{width:auto!important;max-width:calc(100% - 20px)}
+  .heroName{width:auto!important;margin-left:20px!important;flex-direction:row!important;flex-wrap:wrap;gap:0 12px}
+  .first,.last{font-size:clamp(2.6rem,14vw,3.4rem)!important}
+  .heroAbout p{width:auto!important;margin:14px 20px 0!important}
+  .ctaBtns{margin-left:20px!important;gap:10px}
+  .ctaBtns button{min-height:48px;padding:0 20px!important;margin:0!important;font-size:15px}
+  .heroCard{width:100%!important;height:auto!important;align-items:center;padding-top:24px}
+  .nestCard{margin:0 auto!important;width:min(320px,calc(100% - 40px))!important;height:auto!important;padding-bottom:16px}
+
+  /* sections */
+  .projects,.about{width:100%!important;padding:0 0 24px}
+  .projectsheading,.aboutHeading{margin-left:0!important;padding:0 20px;font-size:1.8rem!important;flex-wrap:wrap;gap:8px}
+  .colored,.aboutColored{margin-left:0!important;font-size:1.8rem!important}
+  .projectsGrid{padding:0 16px;gap:16px}
+  .pBody{padding:18px}
+  .pTitle{font-size:1.6rem}
+  .pCard:active{scale:.98}
+  .liveLink,.githubLink{min-height:44px;display:inline-flex;align-items:center}
+  .aboutSummary,.aboutMix{width:100%!important;padding:0 16px;box-sizing:border-box}
+  .aboutMix,.educationValuesContainer{flex-direction:column!important;gap:16px}
+  .experienceSection,.educationValuesContainer,.educationCard,.valuesCard{width:100%!important;box-sizing:border-box}
+
+  /* footer */
+  .footer{width:100%!important;height:auto!important;flex-direction:column!important;margin-top:32px}
+  .footerPitch{flex-direction:column!important;gap:24px;padding:28px 16px!important;width:100%!important;box-sizing:border-box}
+  .footerPitchLeft,.footerContact{width:100%!important}
+  .footerContactItem{min-height:56px}
+  .footerBar{flex-direction:column!important;gap:10px;text-align:center;padding-bottom:16px}
+}
+@media (hover:none){.pCard:hover{translate:none;box-shadow:none}.pCard:hover::before{opacity:0}.pCard:hover .pMedia img{transform:none}}

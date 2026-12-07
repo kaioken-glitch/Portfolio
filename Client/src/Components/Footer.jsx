@@ -5,13 +5,13 @@ import '../Footer.css'
 
 export default function Footer() {
   const socials = [
-    { label: 'Email', value: 'lightningcyranus@gmail.com', icon: <MdEmail size={18} /> },
-    { label: 'LinkedIn', value: 'https://www.linkedin.com/in/cyprian-kiprop-147b62227/', icon: <FaLinkedin size={18}/> },
-    { label: 'GitHub', value: 'github.com/cypriankiprop', icon: <FaGithub size={18} /> },
+    { href: 'mailto:lightningcyranus@gmail.com', label: 'Email', value: 'lightningcyranus@gmail.com', icon: <MdEmail size={18} /> },
+    { href: 'https://www.linkedin.com/in/cyprian-kiprop-147b62227/', label: 'LinkedIn', value: 'https://www.linkedin.com/in/cyprian-kiprop-147b62227/', icon: <FaLinkedin size={18}/> },
+    { href: 'https://github.com/kaioken-glitch', label: 'GitHub', value: 'github.com/cypriankiprop', icon: <FaGithub size={18} /> },
   ]
 
   return (
-    <div className="footer">
+    <div className="footer" id="contact" data-reveal>
 
       <div className="footerPitch">
         <div className="footerPitchLeft">
@@ -27,14 +27,14 @@ export default function Footer() {
 
         <div className="footerContact">
           {socials.map((s, i) => (
-            <div className="footerContactItem" key={i}>
+            <a className="footerContactItem" key={i} href={s.href} target="_blank" rel="noopener noreferrer">
               <div className="footerContactIcon">{s.icon}</div>
               <div className="footerContactText">
                 <span className="footerContactLabel">{s.label}</span>
                 <span className="footerContactVal">{s.value}</span>
               </div>
               <span className="footerContactArrow">→</span>
-            </div>
+            </a>
           ))}
         </div>
       </div>

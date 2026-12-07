@@ -1,9 +1,11 @@
 import React from 'react'
 import heroImg from '../assets/IMG_0094.JPG'
+import CountUp from './CountUp'
 
 export default function hero() {
+    const go = (id) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
     return (
-        <div className="hero flex flex-col items-center justify-center 
+        <div id="home" className="hero flex flex-col items-center justify-center 
         width-full">
             <div className="heroAbout">
                 <h4>AVAILABLE FOR HIRE</h4>
@@ -17,7 +19,7 @@ export default function hero() {
                 </p>
 
                 <div className="ctaBtns">
-                    <button className='heroWork px-2 py-2 text-white border border-[#2E2E2E]
+                    <button onClick={() => go('work')} className='heroWork px-2 py-2 text-white border border-[#2E2E2E]
                     ml-4'>
                         See My Work
                     </button>
@@ -38,15 +40,15 @@ export default function hero() {
                     </div>
                     <div className="nestInfo">
                         <div className="nestExp">
-                            <h3 className='nestStats'>4+</h3>
+                            <h3 className='nestStats'><CountUp to={4} suffix="+" /></h3>
                             <h5 className='nestStatsDescp'>Years exp.</h5>
                         </div>
                         <div className="nestExp">
-                            <h3 className='nestStats'>15</h3>
+                            <h3 className='nestStats'><CountUp to={15} /></h3>
                             <h5 className='nestStatsDescp'>Projects Shipped.</h5>
                         </div>
                         <div className="nestExp">
-                            <h3 className='nestStats'>12</h3>
+                            <h3 className='nestStats'><CountUp to={12} /></h3>
                             <h5 className='nestStatsDescp'>happy Clients.</h5>
                         </div>
                     </div>

@@ -80,7 +80,7 @@ const VALUES = [
 
 export default function About() {
     return (
-        <div className="about">
+        <div className="about" id="about" data-reveal>
             <div className="aboutPill">
                 <h5>ABOUT & EXPERIENCE</h5>
             </div>
